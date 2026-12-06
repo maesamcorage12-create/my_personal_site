@@ -40,6 +40,7 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 3. Why must error.tsx start with "use client"?
    Error boundaries in Next.js are client components because they need to handle errors and retry logic interactively in the browser, including the reset/retry button that recovers from the error.
 
+>>>>>>> 222489859471c8e89daafb0a7ec85b40adbb9a2b
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
