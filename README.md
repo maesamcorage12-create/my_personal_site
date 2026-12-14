@@ -40,7 +40,17 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 3. Why must error.tsx start with "use client"?
    Error boundaries in Next.js are client components because they need to handle errors and retry logic interactively in the browser, including the reset/retry button that recovers from the error.
 
->>>>>>> 222489859471c8e89daafb0a7ec85b40adbb9a2b
+## Performance Task – Searchable Projects Page
+
+1. Which of your files are Client Components, and why?
+   `app/projects/ProjectSearch.tsx` and `app/projects/[slug]/favorite-button.tsx` are Client Components because they use `useState` and user interaction events (typing in the search box, clicking the favorite button), which only work in the browser.
+
+2. Why is your /projects page not a Client Component?
+   `app/projects/page.tsx` is a Server Component because it only reads project data and renders the list — it doesn't use any state, event handlers, or browser APIs, so it can stay on the server for better performance.
+
+3. How does the list get from the server page to the search box?
+   The server page imports the `projects` array from `@/lib/projects` and passes it as a prop named `projects` to the `ProjectSearch` client component, which then filters and displays the data.
+
 ## Deploy on Vercel
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
