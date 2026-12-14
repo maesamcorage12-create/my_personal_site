@@ -5,9 +5,9 @@ export type Project = {
 };
 
 export const projects: Project[] = [
-  { slug: "portfolio", name: "Portfolio", description: "My personal site built with Next.js" },
-  { slug: "todo-app", name: "Todo App", description: "A simple task list" },
-  { slug: "weather-app", name: "Weather App", description: "Shows the weather of the city" },
+  { slug: "portfolio", name: "Portfolio", description: "My personal portfolio site built with Next.js" },
+  { slug: "personalsite", name: "Personal Site", description: "A personal website showcasing my work" },
+  { slug: "bookingsystem", name: "Booking System", description: "An appointment booking and scheduling app" },
 ];
 
 export function getProject(slug: string) {
